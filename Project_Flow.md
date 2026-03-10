@@ -1,0 +1,1 @@
+Don't do anything in hurry. I'm here for 1000+ chats.
